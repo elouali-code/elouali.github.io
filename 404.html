@@ -1,32 +1,111 @@
-<!doctype html>
-<html lang="fr">
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>404 - Page non trouvee</title>
-  <meta name="description" content="La page demandee est introuvable. Retournez a l'accueil du portfolio." />
-  <link rel="canonical" href="https://elouali.github.io/404.html" />
-  <style>
-    body { margin:0; min-height:100vh; display:grid; place-items:center; font-family:Arial,sans-serif; background:#0b1220; color:#e2e8f0; }
-    .card { max-width:640px; padding:28px; border:1px solid #334155; border-radius:14px; background:#111827; text-align:center; }
-    a { color:#38bdf8; text-decoration:none; font-weight:600; }
-  </style>
-		<link rel="stylesheet" href="assets/css/responsive.css" />
+  <title>Page introuvable — Abderrahman El Ouali</title>
+  <meta name="description" content="La page demandée est introuvable. Retournez à l'accueil du portfolio." />
+  <meta name="robots" content="noindex" />
+  <!-- @assets -->
+  <meta name="theme-color" content="#0a0e1a" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
+  <script>try{var t=localStorage.getItem('portfolio-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <script src="/assets/js/site.js" defer></script>
+  <!-- /@assets -->
 </head>
 <body>
-		<div class="portfolio-it-background" aria-hidden="true">
-			<div class="portfolio-it-planet"></div>
-			<span class="portfolio-it-node"></span>
-			<span class="portfolio-it-node"></span>
-			<span class="portfolio-it-node"></span>
-		</div>
+  <!-- @header:none -->
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="/pages/index.html" aria-label="Accueil &mdash; Abderrahman El Ouali">
+        <img src="/assets/images/IMG_0318.webp" alt="" width="38" height="38" />
+        <span class="brand-text"><strong>Abderrahman El Ouali</strong><small>Data Engineer &middot; Architecture IT</small></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="/pages/index.html">Accueil</a></li>
+          <li><a href="/pages/about.html">&Agrave; propos</a></li>
+          <li><a href="/pages/experiences.html">Parcours</a></li>
+          <li><a href="/pages/projects-hub.html">Projets</a></li>
+          <li><a href="/pages/articles.html">Articles</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta-mobile" href="/pages/index.html#contact">Me contacter</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Basculer le th&egrave;me clair / sombre"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
+        <a class="btn btn-primary btn-sm nav-cta" href="/pages/index.html#contact">Me contacter</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <!-- /@header -->
 
-  <div class="card">
-    <h1>404</h1>
-    <p>La page demandee est introuvable.</p>
-    <p><a href="/pages/index.html">Retour a l'accueil</a></p>
-  </div>
+  <main id="main">
+    <section class="page-hero" style="padding:120px 0">
+      <div class="container" style="text-align:center">
+        <span class="kicker">Erreur 404</span>
+        <h1 style="margin-left:auto;margin-right:auto">Cette page n'existe pas</h1>
+        <p class="lead" style="margin:0 auto 32px">Le lien est peut-être obsolète ou la page a été déplacée.</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a href="/pages/index.html" class="btn btn-primary"><i class="fas fa-house"></i> Retour à l'accueil</a>
+          <a href="/pages/projects-hub.html" class="btn btn-ghost">Voir les projets</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- @footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong>Abderrahman El Ouali</strong>
+        <p>Ing&eacute;nieur INSA Toulouse &mdash; data engineering, architecture IT et cloud.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:el-ouali@insa-toulouse.fr" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/pages/about.html">&Agrave; propos</a></li>
+          <li><a href="/pages/experiences.html">Parcours</a></li>
+          <li><a href="/pages/articles.html">Articles</a></li>
+          <li><a href="/pages/index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Projets</h4>
+        <ul>
+          <li><a href="/pages/projects-data.html">Data &amp; IA</a></li>
+          <li><a href="/pages/projects-archi.html">Architecture IT</a></li>
+          <li><a href="/pages/projects-dev.html">DevOps &amp; Dev</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="/assets/docs/Cv_EL_OUALI_2025.pdf" download><i class="fas fa-file-arrow-down"></i>CV (PDF)</a></li>
+          <li><a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i>LinkedIn</a></li>
+          <li><a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i>GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-year>2026</span> Abderrahman El Ouali. Tous droits r&eacute;serv&eacute;s.</span>
+      <a href="#top">Haut de page <i class="fas fa-arrow-up"></i></a>
+    </div>
+  </footer>
+  <script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js" defer></script>
+  <script src="https://files.bpcontent.cloud/2026/02/10/08/20260210084024-LPO917N1.js" defer></script>
+  <!-- /@footer -->
 </body>
 </html>
-
-

@@ -1,70 +1,76 @@
-<html lang="fr">
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
 <head>
-  <title>Projet - Détection IA de Feux de Forêt</title>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projet - Détection IA de Feux de Forêt</title>
   <!-- SEO START -->
-  <meta name="description" content="Etude de cas IA: module de computer vision temps reel pour detecter les departs de feux de foret par cameras de surveillance avec YOLOv8, data engineering et Green IT." />
+  <meta name="description" content="Étude de cas IA: module de computer vision temps réel pour détecter les departs de feux de foret par caméras de surveillance avec YOLOv8, data engineering et Green IT." />
   <link rel="canonical" href="https://elouali.github.io/pages/projects/project-forest-fire-ai.html" />
-
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Projet - Détection IA de Feux de Forêt" />
-  <meta property="og:description" content="Detection temps reel de fumee avec YOLOv8, dataset de 33 000 images, split par camera et mesure d'impact ecologique avec CodeCarbon." />
+  <meta property="og:description" content="Détection temps réel de fumée avec YOLOv8, dataset de 33 000 images, split par caméra et mesure d'impact ecologique avec CodeCarbon." />
   <meta property="og:url" content="https://elouali.github.io/pages/projects/project-forest-fire-ai.html" />
   <meta property="og:image" content="https://elouali.github.io/assets/images/logo.jpg" />
-
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Projet - Détection IA de Feux de Forêt" />
-  <meta name="twitter:description" content="Module IA de detection de departs de feux de foret par cameras de surveillance, integre dans une architecture microservices." />
+  <meta name="twitter:description" content="Module IA de détection de departs de feux de foret par caméras de surveillance, integre dans une architecture microservices." />
   <meta name="twitter:image" content="https://elouali.github.io/assets/images/logo.jpg" />
-  <!-- SEO END --><link rel="stylesheet" href="../../assets/css/main.css" />
+  <!-- SEO END -->
+  <!-- @assets -->
+  <meta name="theme-color" content="#0a0e1a" />
+  <link rel="icon" type="image/png" href="../../favicon.png" />
+  <link rel="apple-touch-icon" href="../../favicon.png" />
+  <link rel="alternate" hreflang="fr" href="https://elouali.github.io/pages/projects/project-forest-fire-ai.html" />
+  <link rel="alternate" hreflang="en" href="https://elouali.github.io/en/projects/project-forest-fire-ai.html" />
+  <link rel="alternate" hreflang="x-default" href="https://elouali.github.io/pages/projects/project-forest-fire-ai.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-  <link rel="stylesheet" href="../../assets/css/project-template.css" />
-		<link rel="stylesheet" href="../../assets/css/responsive.css" />
-		<link rel="stylesheet" href="../../assets/css/theme-toggle.css" />
-		<script src="../../assets/js/theme-toggle.js"></script>
+  <link rel="stylesheet" href="../../assets/css/site.css" />
+  <script>try{var t=localStorage.getItem('portfolio-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <script src="../../assets/js/site.js" defer></script>
+  <!-- /@assets -->
 </head>
-<body class="project-page is-preload">
-		<div class="portfolio-it-background" aria-hidden="true">
-			<div class="portfolio-it-planet"></div>
-			<span class="portfolio-it-node"></span>
-			<span class="portfolio-it-node"></span>
-			<span class="portfolio-it-node"></span>
-		</div>
-
-  <div id="menu-overlay"></div>
-  <nav id="sidebar-menu">
-    <div class="menu-header"><span style="color:#fff;font-weight:700;letter-spacing:1px;">MENU</span><div class="menu-close"><i class="fas fa-times"></i></div></div>
-    <ul class="menu-links">
-      <li><a href="../index.html">Accueil</a></li>
-      <li><a href="../about.html">A propos</a></li>
-      <li><a href="../experiences.html">Experiences</a></li>
-      <li><a href="../projects-hub.html">Projets</a></li>
-      <li><a href="../articles.html">Articles</a></li>
-      <li><a href="../index.html#footer">Contact</a></li>
-    </ul>
-  </nav>
-
-  <div id="page-wrapper">
-    <section id="header">
-      <div class="container">
-        <div id="logo"><img loading="lazy" decoding="async" src="../../assets/images/IMG_0318.webp" alt="Abderrahman El Ouali" /><h1><a href="../index.html">Abderrahman El Ouali</a></h1></div>
-        <div style="display:flex;align-items:center;"><button class="theme-toggle" id="theme-toggle-btn" aria-label="Changer de thème"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button><div class="menu-toggle" id="menu-btn"><i class="fas fa-bars"></i><span>Menu</span></div></div>
+<body>
+  <!-- @header:projects -->
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Accueil &mdash; Abderrahman El Ouali">
+        <img src="../../assets/images/IMG_0318.webp" alt="" width="38" height="38" />
+        <span class="brand-text"><strong>Abderrahman El Ouali</strong><small>Data Engineer &middot; Architecture IT</small></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="../about.html">&Agrave; propos</a></li>
+          <li><a href="../experiences.html">Parcours</a></li>
+          <li><a href="../projects-hub.html" aria-current="page">Projets</a></li>
+          <li><a href="../articles.html">Articles</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta-mobile" href="../index.html#contact">Me contacter</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Choisir la langue"><a href="../../pages/projects/project-forest-fire-ai.html" hreflang="fr" lang="fr" title="Fran&ccedil;ais" aria-current="true">FR</a><a href="../../en/projects/project-forest-fire-ai.html" hreflang="en" lang="en" title="English">EN</a></div>
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Basculer le th&egrave;me clair / sombre"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
+        <a class="btn btn-primary btn-sm nav-cta" href="../index.html#contact">Me contacter</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
       </div>
-    </section>
+    </div>
+  </header>
+  <!-- /@header -->
 
-    <main class="project-main">
+  <main id="main" class="project-main">
       <section class="project-hero reveal">
         <div class="container">
+          <ol class="breadcrumb"><li><a href="../projects-hub.html">Projets</a></li><li><a href="../projects-data.html">Data &amp; IA</a></li><li aria-current="page">Détection IA de Feux de Forêt</li></ol>
           <span class="project-type"><i class="fas fa-fire"></i> Data / IA / Computer Vision</span>
           <h1>Détection IA de Feux de Forêt</h1>
           <p>Développement d'un module d'intelligence artificielle capable d'identifier en temps réel les fumées de départs de feux de forêt depuis des caméras de surveillance, avec une intégration pensée pour une architecture microservices globale.</p>
           <div class="project-meta">
-            <article class="meta-card"><span>Role</span><strong>IA & Data Engineer</strong></article>
+            <article class="meta-card"><span>Rôle</span><strong>IA & Data Engineer</strong></article>
             <article class="meta-card"><span>Contexte</span><strong>Module IA temps réel</strong></article>
             <article class="meta-card"><span>Domaine</span><strong>Surveillance environnementale</strong></article>
             <article class="meta-card"><span>Stack</span><strong>Python, YOLOv8, Linux GPU, CodeCarbon</strong></article>
@@ -75,11 +81,11 @@
       <section class="container project-grid">
         <article class="project-slider reveal" data-slider>
           <div class="slides">
-            <figure class="slide"><img loading="lazy" decoding="async" src="https://drive.google.com/thumbnail?id=12jBC3es4tuKVWadg739leA_fVFHxf_cd&amp;sz=w1400" alt="Apercu video du module IA de detection de depart de feu" /><figcaption>Surveillance visuelle continue: identifier tres tot les signaux faibles de fumee avant propagation.</figcaption></figure>
-            <figure class="slide"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="Infrastructure de calcul pour entrainement IA" /><figcaption>Entrainement optimise sur serveur GPU distant et suivi de l'empreinte carbone avec CodeCarbon.</figcaption></figure>
+            <figure class="slide"><img loading="lazy" decoding="async" src="https://drive.google.com/thumbnail?id=12jBC3es4tuKVWadg739leA_fVFHxf_cd&amp;sz=w1400" alt="Apercu vidéo du module IA de détection de depart de feu" /><figcaption>Surveillance visuelle continue: identifier très tot les signaux faibles de fumée avant propagation.</figcaption></figure>
+            <figure class="slide"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="Infrastructure de calcul pour entraînement IA" /><figcaption>Entraînement optimise sur serveur GPU distant et suivi de l'empreinte carbone avec CodeCarbon.</figcaption></figure>
           </div>
-          <button class="slider-control prev" type="button" aria-label="Slide precedente"><i class="fas fa-chevron-left"></i></button>
-          <button class="slider-control next" type="button" aria-label="Slide suivante"><i class="fas fa-chevron-right"></i></button>
+          <button class="slider-control prev" type="button" aria-label="Image pr&eacute;c&eacute;dente"><i class="fas fa-chevron-left"></i></button>
+          <button class="slider-control next" type="button" aria-label="Image suivante"><i class="fas fa-chevron-right"></i></button>
           <div class="slider-dots"></div>
         </article>
 
@@ -134,21 +140,57 @@
         </section>
 
         <section class="project-cta reveal">
-          <a href="https://drive.google.com/file/d/12jBC3es4tuKVWadg739leA_fVFHxf_cd/view?resourcekey" target="_blank" rel="noopener noreferrer" class="btn-primary"><i class="fas fa-external-link-alt"></i> Voir la ressource du projet</a>
-          <a href="../projects-data.html" class="btn-primary"><i class="fas fa-arrow-left"></i> Retour aux projets Data & IA</a>
+          <a href="https://drive.google.com/file/d/12jBC3es4tuKVWadg739leA_fVFHxf_cd/view?resourcekey" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fas fa-external-link-alt"></i> Voir la ressource du projet</a>
+          <a href="../projects-data.html" class="btn btn-ghost"><i class="fas fa-arrow-left"></i> Retour aux projets Data &amp; IA</a>
         </section>
       </section>
     </main>
 
-    <section id="footer"><div class="container"><p>&copy; 2026 Abderrahman El Ouali. Tous droits reserves.</p></div></section>
-  </div>
-
-  <script src="../../assets/js/jquery.min.js"></script>
-  <script src="../../assets/js/jquery.dropotron.min.js"></script>
-  <script src="../../assets/js/browser.min.js"></script>
-  <script src="../../assets/js/breakpoints.min.js"></script>
-  <script src="../../assets/js/util.js"></script>
-  <script src="../../assets/js/main.js"></script>
-  <script src="../../assets/js/project-template.js"></script>
+  <!-- @footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong>Abderrahman El Ouali</strong>
+        <p>Ing&eacute;nieur INSA Toulouse &mdash; data engineering, architecture IT et cloud.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:el-ouali@insa-toulouse.fr" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="../about.html">&Agrave; propos</a></li>
+          <li><a href="../experiences.html">Parcours</a></li>
+          <li><a href="../articles.html">Articles</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Projets</h4>
+        <ul>
+          <li><a href="../projects-data.html">Data &amp; IA</a></li>
+          <li><a href="../projects-archi.html">Architecture IT</a></li>
+          <li><a href="../projects-dev.html">DevOps &amp; Dev</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="../../assets/docs/Cv_EL_OUALI_2025.pdf" download><i class="fas fa-file-arrow-down"></i>CV (PDF)</a></li>
+          <li><a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i>LinkedIn</a></li>
+          <li><a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i>GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-year>2026</span> Abderrahman El Ouali. Tous droits r&eacute;serv&eacute;s.</span>
+      <a href="#top">Haut de page <i class="fas fa-arrow-up"></i></a>
+    </div>
+  </footer>
+  <script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js" defer></script>
+  <script src="https://files.bpcontent.cloud/2026/02/10/08/20260210084024-LPO917N1.js" defer></script>
+  <!-- /@footer -->
 </body>
 </html>

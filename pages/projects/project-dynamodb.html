@@ -1,71 +1,76 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="no-js">
 <head>
-  <title>Projet - Migration Architecture Data Serverless</title>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-  
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projet - Migration Architecture Data Serverless</title>
   <!-- SEO START -->
-  <meta name="description" content="Etude de cas cloud data: migration d'une architecture S3 vers DynamoDB, Lambda, SQS et AWS CDK pour obtenir des lectures directes, scalables et maintenables." />
+  <meta name="description" content="Étude de cas cloud data: migration d'une architecture S3 vers DynamoDB, Lambda, SQS et AWS CDK pour obtenir des lectures directes, scalables et maintenables." />
   <link rel="canonical" href="https://elouali.github.io/pages/projects/project-dynamodb.html" />
-
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Projet - Migration Architecture Data Serverless" />
-  <meta property="og:description" content="Migration d'une architecture data vers un modele serverless DynamoDB + Lambda pour reduire la latence et simplifier l'exploitation." />
+  <meta property="og:description" content="Migration d'une architecture data vers un modèle serverless DynamoDB + Lambda pour réduire la latence et simplifier l'exploitation." />
   <meta property="og:url" content="https://elouali.github.io/pages/projects/project-dynamodb.html" />
   <meta property="og:image" content="https://elouali.github.io/assets/images/logo.jpg" />
-
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Projet - Migration Architecture Data Serverless" />
-  <meta name="twitter:description" content="Migration d'une architecture data vers un modele serverless DynamoDB + Lambda pour reduire la latence et simplifier l'exploitation." />
+  <meta name="twitter:description" content="Migration d'une architecture data vers un modèle serverless DynamoDB + Lambda pour réduire la latence et simplifier l'exploitation." />
   <meta name="twitter:image" content="https://elouali.github.io/assets/images/logo.jpg" />
-  <!-- SEO END --><link rel="stylesheet" href="../../assets/css/main.css" />
+  <!-- SEO END -->
+  <!-- @assets -->
+  <meta name="theme-color" content="#0a0e1a" />
+  <link rel="icon" type="image/png" href="../../favicon.png" />
+  <link rel="apple-touch-icon" href="../../favicon.png" />
+  <link rel="alternate" hreflang="fr" href="https://elouali.github.io/pages/projects/project-dynamodb.html" />
+  <link rel="alternate" hreflang="en" href="https://elouali.github.io/en/projects/project-dynamodb.html" />
+  <link rel="alternate" hreflang="x-default" href="https://elouali.github.io/pages/projects/project-dynamodb.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-  <link rel="stylesheet" href="../../assets/css/project-template.css" />
-		<link rel="stylesheet" href="../../assets/css/responsive.css" />
-		<link rel="stylesheet" href="../../assets/css/theme-toggle.css" />
-		<script src="../../assets/js/theme-toggle.js"></script>
+  <link rel="stylesheet" href="../../assets/css/site.css" />
+  <script>try{var t=localStorage.getItem('portfolio-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <script src="../../assets/js/site.js" defer></script>
+  <!-- /@assets -->
 </head>
-<body class="project-page is-preload">
-		<div class="portfolio-it-background" aria-hidden="true">
-			<div class="portfolio-it-planet"></div>
-			<span class="portfolio-it-node"></span>
-			<span class="portfolio-it-node"></span>
-			<span class="portfolio-it-node"></span>
-		</div>
-
-  <div id="menu-overlay"></div>
-  <nav id="sidebar-menu">
-    <div class="menu-header"><span style="color:#fff;font-weight:700;letter-spacing:1px;">MENU</span><div class="menu-close"><i class="fas fa-times"></i></div></div>
-    <ul class="menu-links">
-      <li><a href="../index.html">Accueil</a></li>
-      <li><a href="../about.html">A propos</a></li>
-      <li><a href="../experiences.html">Experiences</a></li>
-      <li><a href="../projects-hub.html">Projets</a></li>
-      <li><a href="../articles.html">Articles</a></li>
-      <li><a href="../index.html#footer">Contact</a></li>
-    </ul>
-  </nav>
-
-  <div id="page-wrapper">
-    <section id="header">
-      <div class="container">
-        <div id="logo"><img loading="lazy" decoding="async" src="../../assets/images/IMG_0318.webp" alt="Abderrahman El Ouali" /><h1><a href="../index.html">Abderrahman El Ouali</a></h1></div>
-        <div style="display:flex;align-items:center;"><button class="theme-toggle" id="theme-toggle-btn" aria-label="Changer de thème"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button><div class="menu-toggle" id="menu-btn"><i class="fas fa-bars"></i><span>Menu</span></div></div>
+<body>
+  <!-- @header:projects -->
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Accueil &mdash; Abderrahman El Ouali">
+        <img src="../../assets/images/IMG_0318.webp" alt="" width="38" height="38" />
+        <span class="brand-text"><strong>Abderrahman El Ouali</strong><small>Data Engineer &middot; Architecture IT</small></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="../about.html">&Agrave; propos</a></li>
+          <li><a href="../experiences.html">Parcours</a></li>
+          <li><a href="../projects-hub.html" aria-current="page">Projets</a></li>
+          <li><a href="../articles.html">Articles</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta-mobile" href="../index.html#contact">Me contacter</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Choisir la langue"><a href="../../pages/projects/project-dynamodb.html" hreflang="fr" lang="fr" title="Fran&ccedil;ais" aria-current="true">FR</a><a href="../../en/projects/project-dynamodb.html" hreflang="en" lang="en" title="English">EN</a></div>
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Basculer le th&egrave;me clair / sombre"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
+        <a class="btn btn-primary btn-sm nav-cta" href="../index.html#contact">Me contacter</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
       </div>
-    </section>
+    </div>
+  </header>
+  <!-- /@header -->
 
-    <main class="project-main">
+  <main id="main" class="project-main">
       <section class="project-hero reveal">
         <div class="container">
+          <ol class="breadcrumb"><li><a href="../projects-hub.html">Projets</a></li><li><a href="../projects-archi.html">Architecture IT</a></li><li aria-current="page">Migration Architecture Serverless O(1)</li></ol>
           <span class="project-type"><i class="fas fa-database"></i> Data / Cloud</span>
           <h1>Migration Architecture Serverless O(1)</h1>
-          <p>Refonte d'une architecture de consultation data afin de remplacer un parcours couteux de fichiers par un acces direct, previsible et industrialise autour de services AWS serverless.</p>
+          <p>Refonte d'une architecture de consultation data afin de remplacer un parcours couteux de fichiers par un accès direct, prévisible et industrialise autour de services AWS serverless.</p>
           <div class="project-meta">
-            <article class="meta-card"><span>Role</span><strong>Conception Cloud & Data</strong></article>
+            <article class="meta-card"><span>Rôle</span><strong>Conception Cloud & Data</strong></article>
             <article class="meta-card"><span>Contexte</span><strong>Airbus</strong></article>
             <article class="meta-card"><span>Domaine</span><strong>Architecture Data Serverless</strong></article>
             <article class="meta-card"><span>Stack</span><strong>DynamoDB, Lambda, SQS, S3, AWS CDK</strong></article>
@@ -76,82 +81,109 @@
       <section class="container project-grid">
         <article class="project-slider reveal" data-slider>
           <div class="slides">
-            <figure class="slide"><img loading="lazy" decoding="async" src="../../assets/images/projet-dynamodb.webp" alt="Architecture cible DynamoDB" /><figcaption>Architecture cible orientee acces direct: les donnees utiles sont indexees dans DynamoDB, exposees via Lambda et deployees avec AWS CDK.</figcaption></figure>
+            <figure class="slide"><img loading="lazy" decoding="async" src="../../assets/images/projet-dynamodb.webp" alt="Architecture cible DynamoDB" /><figcaption>Architecture cible orientée accès direct: les données utiles sont indexées dans DynamoDB, exposées via Lambda et déployées avec AWS CDK.</figcaption></figure>
           </div>
-          <button class="slider-control prev" type="button" aria-label="Slide precedente"><i class="fas fa-chevron-left"></i></button>
-          <button class="slider-control next" type="button" aria-label="Slide suivante"><i class="fas fa-chevron-right"></i></button>
+          <button class="slider-control prev" type="button" aria-label="Image pr&eacute;c&eacute;dente"><i class="fas fa-chevron-left"></i></button>
+          <button class="slider-control next" type="button" aria-label="Image suivante"><i class="fas fa-chevron-right"></i></button>
           <div class="slider-dots"></div>
         </article>
 
         <section class="project-section reveal">
           <h2>Contexte</h2>
-          <p>Le systeme initial reposait sur des fichiers stockes dans S3. Pour repondre a une requete, l'application devait identifier puis parcourir un volume de donnees trop large par rapport au besoin reel. Ce fonctionnement etait acceptable pour de l'archivage ou de l'analyse batch, mais moins adapte a un usage applicatif avec besoin de reponse rapide.</p>
-          <p>L'objectif etait de conserver la robustesse du stockage data tout en ajoutant une couche de consultation plus efficace, plus maintenable et plus simple a deployer dans differents environnements.</p>
+          <p>Le système initial reposait sur des fichiers stockes dans S3. Pour répondre à une requête, l'application devait identifier puis parcourir un volume de données trop large par rapport au besoin réel. Ce fonctionnement était acceptable pour de l'archivage ou de l'analyse batch, mais moins adapte à un usage applicatif avec besoin de réponse rapide.</p>
+          <p>L'objectif était de conserver la robustesse du stockage data tout en ajoutant une couche de consultation plus efficace, plus maintenable et plus simple à déployer dans différents environnements.</p>
         </section>
 
         <section class="project-section reveal">
           <h2>Architecture cible</h2>
           <ul class="project-list">
-            <li>Creation d'un modele DynamoDB base sur les cles de consultation metier les plus frequentes.</li>
-            <li>Conservation de S3 comme couche source / stockage durable pour les donnees brutes ou historisees.</li>
-            <li>Utilisation de Lambda pour exposer une logique stateless de lecture, transformation legere et controle des erreurs.</li>
-            <li>Ajout de SQS pour decoupler certains traitements et absorber les variations de charge.</li>
-            <li>Description de l'infrastructure avec AWS CDK afin de versionner, relire et redeployer l'architecture proprement.</li>
+            <li>Création d'un modèle DynamoDB base sur les clés de consultation métier les plus fréquentes.</li>
+            <li>Conservation de S3 comme couche source / stockage durable pour les données brutes ou historisées.</li>
+            <li>Utilisation de Lambda pour exposer une logique stateless de lecture, transformation légère et contrôle des erreurs.</li>
+            <li>Ajout de SQS pour découpler certains traitements et absorber les variations de charge.</li>
+            <li>Description de l'infrastructure avec AWS CDK afin de versionner, relire et redéployer l'architecture proprement.</li>
           </ul>
         </section>
 
         <section class="project-section reveal">
-          <h2>Demarche</h2>
+          <h2>Démarche</h2>
           <ul class="project-list">
-            <li>Analyse des chemins de lecture existants pour identifier les requetes lentes et les patterns repetitifs.</li>
-            <li>Definition d'une strategie de cle DynamoDB adaptee aux acces applicatifs, sans chercher a reproduire le modele fichier.</li>
-            <li>Separation claire entre stockage, file d'evenements, logique applicative et infrastructure as code.</li>
-            <li>Validation progressive avec des jeux de donnees representatifs afin de verifier le comportement et la simplicite d'exploitation.</li>
+            <li>Analyse des chemins de lecture existants pour identifier les requêtes lentes et les patterns répétitifs.</li>
+            <li>Définition d'une stratégie de clé DynamoDB adaptée aux accès applicatifs, sans chercher à reproduire le modèle fichier.</li>
+            <li>Séparation claire entre stockage, file d'événements, logique applicative et infrastructure as code.</li>
+            <li>Validation progressive avec des jeux de données représentatifs afin de vérifier le comportement et la simplicité d'exploitation.</li>
           </ul>
         </section>
 
         <section class="project-section reveal">
-          <h2>Resultats</h2>
+          <h2>Résultats</h2>
           <div class="results-grid">
-            <article class="result-card"><i class="fas fa-stopwatch"></i><h3>Acces plus directs</h3><p>Les lectures applicatives ne dependent plus d'un parcours large de fichiers: la donnee cible est adressee par cle.</p></article>
-            <article class="result-card"><i class="fas fa-scale-balanced"></i><h3>Scalabilite native</h3><p>Le recours a DynamoDB, Lambda et SQS reduit la gestion serveur et facilite l'absorption des variations de charge.</p></article>
-            <article class="result-card"><i class="fas fa-code"></i><h3>Infrastructure reproductible</h3><p>La definition CDK rend les environnements plus faciles a relire, deployer et maintenir.</p></article>
+            <article class="result-card"><i class="fas fa-stopwatch"></i><h3>Accès plus directs</h3><p>Les lectures applicatives ne dépendent plus d'un parcours large de fichiers: la donnée cible est adressée par clé.</p></article>
+            <article class="result-card"><i class="fas fa-scale-balanced"></i><h3>Scalabilité native</h3><p>Le recours à DynamoDB, Lambda et SQS réduit la gestion serveur et facilite l'absorption des variations de charge.</p></article>
+            <article class="result-card"><i class="fas fa-code"></i><h3>Infrastructure reproductible</h3><p>La définition CDK rend les environnements plus faciles à relire, déployer et maintenir.</p></article>
           </div>
         </section>
 
         <section class="project-section reveal">
           <h2>Points d'attention</h2>
           <ul class="project-list">
-            <li>Le modele DynamoDB impose de bien connaitre les patterns d'acces avant de definir les cles.</li>
-            <li>La solution ne remplace pas le data lake: elle ajoute une couche optimisee pour les usages applicatifs.</li>
-            <li>Les erreurs et cas limites doivent etre geres explicitement dans les Lambdas pour garder un comportement previsible.</li>
+            <li>Le modèle DynamoDB impose de bien connaitre les patterns d'accès avant de définir les clés.</li>
+            <li>La solution ne remplace pas le data lake: elle ajoute une couche optimisée pour les usages applicatifs.</li>
+            <li>Les erreurs et cas limites doivent être gérés explicitement dans les Lambdas pour garder un comportement prévisible.</li>
           </ul>
         </section>
 
         <section class="project-cta reveal">
-          <a href="../projects-archi.html" class="btn-primary"><i class="fas fa-arrow-left"></i> Retour aux projets Architecture & Cloud</a>
+          <a href="../projects-archi.html" class="btn btn-ghost"><i class="fas fa-arrow-left"></i> Retour aux projets Architecture IT</a>
         </section>
       </section>
     </main>
 
-    <section id="footer"><div class="container"><p>&copy; 2026 Abderrahman El Ouali. Tous droits reserves.</p></div></section>
-  </div>
-
-  <script src="../../assets/js/jquery.min.js"></script>
-  <script src="../../assets/js/jquery.dropotron.min.js"></script>
-  <script src="../../assets/js/browser.min.js"></script>
-  <script src="../../assets/js/breakpoints.min.js"></script>
-  <script src="../../assets/js/util.js"></script>
-  <script src="../../assets/js/main.js"></script>
-  <script src="../../assets/js/project-template.js"></script>
+  <!-- @footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong>Abderrahman El Ouali</strong>
+        <p>Ing&eacute;nieur INSA Toulouse &mdash; data engineering, architecture IT et cloud.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:el-ouali@insa-toulouse.fr" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="../about.html">&Agrave; propos</a></li>
+          <li><a href="../experiences.html">Parcours</a></li>
+          <li><a href="../articles.html">Articles</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Projets</h4>
+        <ul>
+          <li><a href="../projects-data.html">Data &amp; IA</a></li>
+          <li><a href="../projects-archi.html">Architecture IT</a></li>
+          <li><a href="../projects-dev.html">DevOps &amp; Dev</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="../../assets/docs/Cv_EL_OUALI_2025.pdf" download><i class="fas fa-file-arrow-down"></i>CV (PDF)</a></li>
+          <li><a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i>LinkedIn</a></li>
+          <li><a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i>GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-year>2026</span> Abderrahman El Ouali. Tous droits r&eacute;serv&eacute;s.</span>
+      <a href="#top">Haut de page <i class="fas fa-arrow-up"></i></a>
+    </div>
+  </footer>
+  <script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js" defer></script>
+  <script src="https://files.bpcontent.cloud/2026/02/10/08/20260210084024-LPO917N1.js" defer></script>
+  <!-- /@footer -->
 </body>
 </html>
-
-
-
-
-
-
-
-
-

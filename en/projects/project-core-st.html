@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project - Skywise Data Transformation</title>
+  <meta name="description" content="Data engineering case study: transforming industrial data on Palantir Foundry with PySpark, quality checks, business modelling and CI/CD." />
+  <link rel="canonical" href="https://elouali.github.io/en/projects/project-core-st.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Project - Skywise Data Transformation" />
+  <meta property="og:description" content="PySpark pipelines on Palantir Foundry turning industrial data into reliable, governed data products." />
+  <meta property="og:url" content="https://elouali.github.io/en/projects/project-core-st.html" />
+  <meta property="og:image" content="https://elouali.github.io/assets/images/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- @assets -->
+  <meta name="theme-color" content="#0a0e1a" />
+  <link rel="icon" type="image/png" href="../../favicon.png" />
+  <link rel="apple-touch-icon" href="../../favicon.png" />
+  <link rel="alternate" hreflang="fr" href="https://elouali.github.io/pages/projects/project-core-st.html" />
+  <link rel="alternate" hreflang="en" href="https://elouali.github.io/en/projects/project-core-st.html" />
+  <link rel="alternate" hreflang="x-default" href="https://elouali.github.io/pages/projects/project-core-st.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/site.css" />
+  <script>try{var t=localStorage.getItem('portfolio-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <script src="../../assets/js/site.js" defer></script>
+  <!-- /@assets -->
+</head>
+<body>
+  <!-- @header:projects -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Home &mdash; Abderrahman El Ouali">
+        <img src="../../assets/images/IMG_0318.webp" alt="" width="38" height="38" />
+        <span class="brand-text"><strong>Abderrahman El Ouali</strong><small>Data Engineer &middot; IT Architecture</small></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../experiences.html">Experience</a></li>
+          <li><a href="../projects-hub.html" aria-current="page">Projects</a></li>
+          <li><a href="../articles.html">Articles</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta-mobile" href="../index.html#contact">Contact me</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Choose language"><a href="../../pages/projects/project-core-st.html" hreflang="fr" lang="fr" title="Fran&ccedil;ais">FR</a><a href="../../en/projects/project-core-st.html" hreflang="en" lang="en" title="English" aria-current="true">EN</a></div>
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Toggle light / dark theme"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
+        <a class="btn btn-primary btn-sm nav-cta" href="../index.html#contact">Contact me</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <!-- /@header -->
+
+  <main id="main" class="project-main">
+      <section class="project-hero reveal"><div class="container">
+          <ol class="breadcrumb"><li><a href="../projects-hub.html">Projects</a></li><li><a href="../projects-data.html">Data &amp; AI</a></li><li aria-current="page">Data Transformation on Skywise</li></ol>
+        <span class="project-type"><i class="fas fa-chart-line"></i> Data Engineering</span>
+        <h1>Data Transformation on Skywise</h1>
+        <p>Industrialising transformation pipelines to turn heterogeneous engineering data into reliable, governed data products that business teams can use directly.</p>
+        <div class="project-meta">
+          <article class="meta-card"><span>Role</span><strong>Data Engineer</strong></article>
+          <article class="meta-card"><span>Context</span><strong>Airbus</strong></article>
+          <article class="meta-card"><span>Domain</span><strong>Data Platform</strong></article>
+          <article class="meta-card"><span>Stack</span><strong>Palantir Foundry, PySpark, Python, CI/CD</strong></article>
+        </div>
+      </div></section>
+
+      <section class="container project-grid">
+        <article class="project-slider reveal" data-slider>
+          <div class="slides">
+            <figure class="slide"><img loading="lazy" decoding="async" src="../../assets/images/pipline.webp" alt="Data pipeline" /><figcaption>Transformation pipeline and data lineage.</figcaption></figure>
+            <figure class="slide"><img loading="lazy" decoding="async" src="../../assets/images/performance_compresseur_complex.webp" alt="Data modelling" /><figcaption>Example of business modelling and structuring of datasets.</figcaption></figure>
+          </div>
+          <button class="slider-control prev" type="button" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+          <button class="slider-control next" type="button" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+          <div class="slider-dots"></div>
+        </article>
+
+        <section class="project-section reveal">
+          <h2>Context</h2>
+          <p>The data came from several source systems, each with different formats, quality levels and business conventions. The challenge was not just transforming files, but delivering datasets that are explainable, reusable and reliable for analysis.</p>
+          <p>In this kind of industrial context, the value of a pipeline depends as much on the quality of its transformations as on its governance: lineage, checks, documentation and the ability to evolve without breaking existing uses.</p>
+        </section>
+
+        <section class="project-section reveal">
+          <h2>Data transformation</h2>
+          <ul class="project-list">
+            <li>Developing PySpark pipelines for cleaning, normalisation and enrichment.</li>
+            <li>Structuring datasets into data products with business semantic models.</li>
+            <li>Setting up automated quality checks and alerting on anomalies.</li>
+            <li>Applying a CI/CD workflow so transformations can evolve safely.</li>
+          </ul>
+        </section>
+
+        <section class="project-section reveal">
+          <h2>Governance &amp; control</h2>
+          <ul class="project-list">
+            <li>Defining stable output schemas to avoid breaking dashboards and downstream consumers.</li>
+            <li>Adding checks on freshness, completeness, typing and functional consistency of columns.</li>
+            <li>Documenting transformation rules so business teams can understand the pipeline.</li>
+            <li>Tracking lineage to understand where fields come from and make investigations easier.</li>
+          </ul>
+        </section>
+
+        <section class="project-section reveal">
+          <h2>Results</h2>
+          <div class="results-grid">
+            <article class="result-card"><i class="fas fa-gears"></i><h3>Robust pipelines</h3><p>Transformations are structured, automatable and easier to maintain.</p></article>
+            <article class="result-card"><i class="fas fa-check-circle"></i><h3>Monitorable quality</h3><p>Freshness, completeness or consistency issues are easier to detect.</p></article>
+            <article class="result-card"><i class="fas fa-chart-pie"></i><h3>Business value</h3><p>Data products become usable for analyses, dashboards and operational decisions.</p></article>
+          </div>
+        </section>
+
+        <section class="project-cta reveal">
+          <a href="../projects-data.html" class="btn btn-ghost"><i class="fas fa-arrow-left"></i> Back to Data &amp; AI projects</a>
+        </section>
+      </section>
+    </main>
+
+  <!-- @footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong>Abderrahman El Ouali</strong>
+        <p>INSA Toulouse engineer &mdash; data engineering, IT architecture and cloud.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:el-ouali@insa-toulouse.fr" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../experiences.html">Experience</a></li>
+          <li><a href="../articles.html">Articles</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Projects</h4>
+        <ul>
+          <li><a href="../projects-data.html">Data &amp; AI</a></li>
+          <li><a href="../projects-archi.html">IT Architecture</a></li>
+          <li><a href="../projects-dev.html">DevOps &amp; Dev</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="../../assets/docs/Cv_EL_OUALI_2025.pdf" download><i class="fas fa-file-arrow-down"></i>Resume (PDF, French)</a></li>
+          <li><a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i>LinkedIn</a></li>
+          <li><a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i>GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-year>2026</span> Abderrahman El Ouali. All rights reserved.</span>
+      <a href="#top">Back to top <i class="fas fa-arrow-up"></i></a>
+    </div>
+  </footer>
+  <script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js" defer></script>
+  <script src="https://files.bpcontent.cloud/2026/02/10/08/20260210084024-LPO917N1.js" defer></script>
+  <!-- /@footer -->
+</body>
+</html>

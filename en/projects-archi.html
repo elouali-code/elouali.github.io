@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IT Architecture &amp; Cloud projects — Abderrahman El Ouali</title>
+  <meta name="description" content="IT and cloud architecture projects: AWS serverless, observability, infrastructure as code, microservices and CI/CD." />
+  <link rel="canonical" href="https://elouali.github.io/en/projects-archi.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="IT Architecture &amp; Cloud projects — Abderrahman El Ouali" />
+  <meta property="og:description" content="AWS serverless, observability, infrastructure as code, microservices and CI/CD." />
+  <meta property="og:url" content="https://elouali.github.io/en/projects-archi.html" />
+  <meta property="og:image" content="https://elouali.github.io/assets/images/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- @assets -->
+  <meta name="theme-color" content="#0a0e1a" />
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="apple-touch-icon" href="../favicon.png" />
+  <link rel="alternate" hreflang="fr" href="https://elouali.github.io/pages/projects-archi.html" />
+  <link rel="alternate" hreflang="en" href="https://elouali.github.io/en/projects-archi.html" />
+  <link rel="alternate" hreflang="x-default" href="https://elouali.github.io/pages/projects-archi.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="../assets/css/site.css" />
+  <script>try{var t=localStorage.getItem('portfolio-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <script src="../assets/js/site.js" defer></script>
+  <!-- /@assets -->
+</head>
+<body>
+  <!-- @header:projects -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home &mdash; Abderrahman El Ouali">
+        <img src="../assets/images/IMG_0318.webp" alt="" width="38" height="38" />
+        <span class="brand-text"><strong>Abderrahman El Ouali</strong><small>Data Engineer &middot; IT Architecture</small></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="experiences.html">Experience</a></li>
+          <li><a href="projects-hub.html" aria-current="page">Projects</a></li>
+          <li><a href="articles.html">Articles</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta-mobile" href="index.html#contact">Contact me</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Choose language"><a href="../pages/projects-archi.html" hreflang="fr" lang="fr" title="Fran&ccedil;ais">FR</a><a href="../en/projects-archi.html" hreflang="en" lang="en" title="English" aria-current="true">EN</a></div>
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Toggle light / dark theme"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
+        <a class="btn btn-primary btn-sm nav-cta" href="index.html#contact">Contact me</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <!-- /@header -->
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container reveal">
+        <ol class="breadcrumb"><li><a href="projects-hub.html">Projects</a></li><li aria-current="page">IT Architecture</li></ol>
+        <h1>IT Architecture &amp; Cloud</h1>
+        <p class="lead">Scalable, resilient and automated architectures, from application systems to cloud environments.</p>
+        <nav class="tabs" aria-label="Project categories">
+          <a href="projects-data.html">Data &amp; AI <span class="count">9</span></a>
+          <a href="projects-archi.html" aria-current="page">IT Architecture <span class="count">6</span></a>
+          <a href="projects-dev.html">DevOps &amp; Dev <span class="count">4</span></a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:8px">
+      <div class="container">
+        <div class="grid grid-3">
+          <article class="project-card reveal">
+            <div class="project-thumb"><img src="../assets/images/projet-dynamodb.webp" alt="Serverless DynamoDB architecture" loading="lazy" /><span class="badge">Airbus</span></div>
+            <div class="project-body">
+              <h3><a href="projects/project-dynamodb.html">O(1) Serverless Data Architecture</a></h3>
+              <p>Moving from static S3 storage to an event-driven DynamoDB + Lambda architecture.</p>
+              <div class="tags"><span class="tag">Lambda</span><span class="tag">DynamoDB</span><span class="tag">AWS CDK</span></div>
+              <div class="project-foot"><span class="link-arrow">Case study <i class="fas fa-arrow-right"></i></span></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb"><img src="../assets/images/projet-monitoring.webp" alt="AWS observability architecture" loading="lazy" /></div>
+            <div class="project-body">
+              <h3><a href="projects/project-monitoring.html">AWS cloud observability</a></h3>
+              <p>CloudWatch dashboards, alarms and notifications deployed as Infrastructure as Code for proactive monitoring.</p>
+              <div class="tags"><span class="tag">CloudWatch</span><span class="tag">SNS</span><span class="tag">IaC</span></div>
+              <div class="project-foot"><span class="link-arrow">Case study <i class="fas fa-arrow-right"></i></span></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb"><img src="../assets/images/freeze4.webp" alt="FREEZE cloud storage service" loading="lazy" /></div>
+            <div class="project-body">
+              <h3><a href="projects/project-freeze.html">FREEZE — Smart cloud storage</a></h3>
+              <p>Serverless file retention service with a stable URI and dynamic S3 cost optimisation.</p>
+              <div class="tags"><span class="tag">S3</span><span class="tag">Serverless</span><span class="tag">FinOps</span></div>
+              <div class="project-foot"><span class="link-arrow">Case study <i class="fas fa-arrow-right"></i></span></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb"><img src="../assets/images/projet-freeze.jpg" alt="Automated cloud deployment" loading="lazy" /></div>
+            <div class="project-body">
+              <h3><a href="projects/project-cloud-automation.html">Automated cloud deployment</a></h3>
+              <p>Secure AWS infrastructure (VPC, EKS, IAM) fully managed as code with Terraform and Ansible.</p>
+              <div class="tags"><span class="tag">Terraform</span><span class="tag">Ansible</span><span class="tag">Kubernetes</span></div>
+              <div class="project-foot"><span class="link-arrow">Case study <i class="fas fa-arrow-right"></i></span></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb"><img src="../assets/images/entraide-frontend.webp" alt="Entraide platform interface" loading="lazy" /></div>
+            <div class="project-body">
+              <h3><a href="projects/project-entraide.html">Microservices architecture</a></h3>
+              <p>Modular backend architecture ensuring the scalability and maintainability of a peer-support platform.</p>
+              <div class="tags"><span class="tag">Docker</span><span class="tag">Spring Cloud</span><span class="tag">API Gateway</span></div>
+              <div class="project-foot"><span class="link-arrow">Case study <i class="fas fa-arrow-right"></i></span></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb"><img src="../assets/images/projet-ardmate.webp" alt="ARDmate CI/CD pipeline" loading="lazy" /><span class="badge">Airbus</span></div>
+            <div class="project-body">
+              <h3><a href="projects/project-ardmate.html">Industrial CI/CD pipelines</a></h3>
+              <p>Full automation of the software lifecycle: build, Pytest unit tests and continuous deployment with Jenkins.</p>
+              <div class="tags"><span class="tag">Jenkins</span><span class="tag">Git Flow</span><span class="tag">DevOps</span></div>
+              <div class="project-foot"><span class="link-arrow">Case study <i class="fas fa-arrow-right"></i></span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- @footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong>Abderrahman El Ouali</strong>
+        <p>INSA Toulouse engineer &mdash; data engineering, IT architecture and cloud.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:el-ouali@insa-toulouse.fr" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="experiences.html">Experience</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Projects</h4>
+        <ul>
+          <li><a href="projects-data.html">Data &amp; AI</a></li>
+          <li><a href="projects-archi.html">IT Architecture</a></li>
+          <li><a href="projects-dev.html">DevOps &amp; Dev</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="../assets/docs/Cv_EL_OUALI_2025.pdf" download><i class="fas fa-file-arrow-down"></i>Resume (PDF, French)</a></li>
+          <li><a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i>LinkedIn</a></li>
+          <li><a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i>GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-year>2026</span> Abderrahman El Ouali. All rights reserved.</span>
+      <a href="#top">Back to top <i class="fas fa-arrow-up"></i></a>
+    </div>
+  </footer>
+  <script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js" defer></script>
+  <script src="https://files.bpcontent.cloud/2026/02/10/08/20260210084024-LPO917N1.js" defer></script>
+  <!-- /@footer -->
+</body>
+</html>

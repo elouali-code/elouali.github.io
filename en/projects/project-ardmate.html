@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project - ARDmate DevOps Industrialisation</title>
+  <meta name="description" content="DevOps case study: refactoring a Python tool, adding Pytest tests, a Jenkins pipeline and Git Flow practices to industrialise delivery." />
+  <link rel="canonical" href="https://elouali.github.io/en/projects/project-ardmate.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Project - ARDmate DevOps Industrialisation" />
+  <meta property="og:description" content="Python refactoring, Pytest tests, Jenkins and Git Flow to turn an internal tool into a maintainable DevOps chain." />
+  <meta property="og:url" content="https://elouali.github.io/en/projects/project-ardmate.html" />
+  <meta property="og:image" content="https://elouali.github.io/assets/images/logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- @assets -->
+  <meta name="theme-color" content="#0a0e1a" />
+  <link rel="icon" type="image/png" href="../../favicon.png" />
+  <link rel="apple-touch-icon" href="../../favicon.png" />
+  <link rel="alternate" hreflang="fr" href="https://elouali.github.io/pages/projects/project-ardmate.html" />
+  <link rel="alternate" hreflang="en" href="https://elouali.github.io/en/projects/project-ardmate.html" />
+  <link rel="alternate" hreflang="x-default" href="https://elouali.github.io/pages/projects/project-ardmate.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/site.css" />
+  <script>try{var t=localStorage.getItem('portfolio-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <script src="../../assets/js/site.js" defer></script>
+  <!-- /@assets -->
+</head>
+<body>
+  <!-- @header:projects -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Home &mdash; Abderrahman El Ouali">
+        <img src="../../assets/images/IMG_0318.webp" alt="" width="38" height="38" />
+        <span class="brand-text"><strong>Abderrahman El Ouali</strong><small>Data Engineer &middot; IT Architecture</small></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../experiences.html">Experience</a></li>
+          <li><a href="../projects-hub.html" aria-current="page">Projects</a></li>
+          <li><a href="../articles.html">Articles</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta-mobile" href="../index.html#contact">Contact me</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Choose language"><a href="../../pages/projects/project-ardmate.html" hreflang="fr" lang="fr" title="Fran&ccedil;ais">FR</a><a href="../../en/projects/project-ardmate.html" hreflang="en" lang="en" title="English" aria-current="true">EN</a></div>
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Toggle light / dark theme"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
+        <a class="btn btn-primary btn-sm nav-cta" href="../index.html#contact">Contact me</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <!-- /@header -->
+
+  <main id="main" class="project-main">
+      <section class="project-hero reveal"><div class="container">
+          <ol class="breadcrumb"><li><a href="../projects-hub.html">Projects</a></li><li><a href="../projects-dev.html">DevOps &amp; Dev</a></li><li aria-current="page">ARDmate DevOps Industrialisation</li></ol>
+        <span class="project-type"><i class="fas fa-code-branch"></i> Dev / DevOps</span>
+        <h1>ARDmate DevOps Industrialisation</h1>
+        <p>Industrialising a Python tool used in an engineering context: refactoring, automated tests, a CI/CD pipeline and more robust delivery practices.</p>
+        <div class="project-meta">
+          <article class="meta-card"><span>Role</span><strong>DevOps Engineer</strong></article>
+          <article class="meta-card"><span>Context</span><strong>Airbus</strong></article>
+          <article class="meta-card"><span>Domain</span><strong>Tooling Engineering</strong></article>
+          <article class="meta-card"><span>Stack</span><strong>Python, Jenkins, Pytest, Git Flow</strong></article>
+        </div>
+      </div></section>
+
+      <section class="container project-grid">
+        <article class="project-slider reveal" data-slider>
+          <div class="slides">
+            <figure class="slide"><img loading="lazy" decoding="async" src="../../assets/images/projet-ardmate.webp" alt="ARDmate pipeline" /><figcaption>Industrialisation pipeline for the tool chain.</figcaption></figure>
+          </div>
+          <button class="slider-control prev" type="button" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+          <button class="slider-control next" type="button" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+          <div class="slider-dots"></div>
+        </article>
+
+        <section class="project-section reveal">
+          <h2>Context</h2>
+          <p>The initial code base was close to a monolithic script: concentrated business logic, little separation of concerns and few automated safeguards. Any change could introduce a regression that was hard to spot before delivery.</p>
+          <p>The need was to turn this tool into a maintainable, testable engineering component delivered through a standard pipeline, without slowing down the developers who used it every day.</p>
+        </section>
+
+        <section class="project-section reveal">
+          <h2>Industrialisation</h2>
+          <ul class="project-list">
+            <li>Refactoring into business modules with a more readable, testable architecture.</li>
+            <li>A unit test suite with Pytest and quality thresholds.</li>
+            <li>Jenkins pipelines for automated build, tests and packaging.</li>
+            <li>Adopting Git Flow and commit conventions for a stable delivery cycle.</li>
+          </ul>
+        </section>
+
+        <section class="project-section reveal">
+          <h2>Software quality</h2>
+          <ul class="project-list">
+            <li>Isolating critical functions to make unit testing and code review easier.</li>
+            <li>Adding automated checks to the pipeline to catch regressions quickly.</li>
+            <li>Clarifying the contribution cycle: branches, reviews, validation and packaging.</li>
+            <li>Laying a healthier foundation for future evolutions of the tool.</li>
+          </ul>
+        </section>
+
+        <section class="project-section reveal">
+          <h2>Results</h2>
+          <div class="results-grid">
+            <article class="result-card"><i class="fas fa-shield-halved"></i><h3>Reliability</h3><p>Changes are checked by tests and a pipeline before integration.</p></article>
+            <article class="result-card"><i class="fas fa-clock"></i><h3>Smoother delivery</h3><p>Technical validation becomes faster and less dependent on manual steps.</p></article>
+            <article class="result-card"><i class="fas fa-sitemap"></i><h3>Maintainability</h3><p>Splitting into modules makes the code more readable and easier to evolve.</p></article>
+          </div>
+        </section>
+
+        <section class="project-cta reveal">
+          <a href="../projects-dev.html" class="btn btn-ghost"><i class="fas fa-arrow-left"></i> Back to DevOps &amp; Dev projects</a>
+        </section>
+      </section>
+    </main>
+
+  <!-- @footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong>Abderrahman El Ouali</strong>
+        <p>INSA Toulouse engineer &mdash; data engineering, IT architecture and cloud.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:el-ouali@insa-toulouse.fr" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../experiences.html">Experience</a></li>
+          <li><a href="../articles.html">Articles</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Projects</h4>
+        <ul>
+          <li><a href="../projects-data.html">Data &amp; AI</a></li>
+          <li><a href="../projects-archi.html">IT Architecture</a></li>
+          <li><a href="../projects-dev.html">DevOps &amp; Dev</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="../../assets/docs/Cv_EL_OUALI_2025.pdf" download><i class="fas fa-file-arrow-down"></i>Resume (PDF, French)</a></li>
+          <li><a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i>LinkedIn</a></li>
+          <li><a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i>GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-year>2026</span> Abderrahman El Ouali. All rights reserved.</span>
+      <a href="#top">Back to top <i class="fas fa-arrow-up"></i></a>
+    </div>
+  </footer>
+  <script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js" defer></script>
+  <script src="https://files.bpcontent.cloud/2026/02/10/08/20260210084024-LPO917N1.js" defer></script>
+  <!-- /@footer -->
+</body>
+</html>

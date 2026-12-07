@@ -1,86 +1,77 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="no-js">
 <head>
-  <title>Projet - Maintenance Predictive OCP</title>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-  
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projet - Maintenance Prédictive OCP</title>
   <!-- SEO START -->
-  <meta name="description" content="Etude de cas data science: maintenance predictive d'un compresseur industriel avec Python, Pandas, Scikit-learn, Flask et interface de prediction." />
+  <meta name="description" content="Étude de cas data science: maintenance prédictive d'un compresseur industriel avec Python, Pandas, Scikit-learn, Flask et interface de prédiction." />
   <link rel="canonical" href="https://elouali.github.io/pages/projects/data_analyse_ocp.html" />
-
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Projet - Maintenance Predictive OCP" />
-  <meta property="og:description" content="Maintenance predictive industrielle avec Python, Scikit-learn, Flask et interface de prediction pour un compresseur critique." />
+  <meta property="og:title" content="Projet - Maintenance Prédictive OCP" />
+  <meta property="og:description" content="Maintenance prédictive industrielle avec Python, Scikit-learn, Flask et interface de prédiction pour un compresseur critique." />
   <meta property="og:url" content="https://elouali.github.io/pages/projects/data_analyse_ocp.html" />
   <meta property="og:image" content="https://elouali.github.io/assets/images/logo.jpg" />
-
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Projet - Maintenance Predictive OCP" />
-  <meta name="twitter:description" content="Maintenance predictive industrielle avec Python, Scikit-learn, Flask et interface de prediction pour un compresseur critique." />
+  <meta name="twitter:title" content="Projet - Maintenance Prédictive OCP" />
+  <meta name="twitter:description" content="Maintenance prédictive industrielle avec Python, Scikit-learn, Flask et interface de prédiction pour un compresseur critique." />
   <meta name="twitter:image" content="https://elouali.github.io/assets/images/logo.jpg" />
-  <!-- SEO END --><link rel="stylesheet" href="../../assets/css/main.css" />
+  <!-- SEO END -->
+  <!-- @assets -->
+  <meta name="theme-color" content="#0a0e1a" />
+  <link rel="icon" type="image/png" href="../../favicon.png" />
+  <link rel="apple-touch-icon" href="../../favicon.png" />
+  <link rel="alternate" hreflang="fr" href="https://elouali.github.io/pages/projects/data_analyse_ocp.html" />
+  <link rel="alternate" hreflang="en" href="https://elouali.github.io/en/projects/data_analyse_ocp.html" />
+  <link rel="alternate" hreflang="x-default" href="https://elouali.github.io/pages/projects/data_analyse_ocp.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-  <link rel="stylesheet" href="../../assets/css/project-template.css" />
-		<link rel="stylesheet" href="../../assets/css/responsive.css" />
-  <link rel="icon" type="image/png" href="../../favicon.png" />
-		<link rel="stylesheet" href="../../assets/css/theme-toggle.css" />
-		<script src="../../assets/js/theme-toggle.js"></script>
+  <link rel="stylesheet" href="../../assets/css/site.css" />
+  <script>try{var t=localStorage.getItem('portfolio-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <script src="../../assets/js/site.js" defer></script>
+  <!-- /@assets -->
 </head>
-<body class="project-page is-preload">
-		<div class="portfolio-it-background" aria-hidden="true">
-			<div class="portfolio-it-planet"></div>
-			<span class="portfolio-it-node"></span>
-			<span class="portfolio-it-node"></span>
-			<span class="portfolio-it-node"></span>
-		</div>
-
-  <div id="menu-overlay"></div>
-
-  <nav id="sidebar-menu">
-    <div class="menu-header">
-      <span style="color:#fff;font-weight:700;letter-spacing:1px;">MENU</span>
-      <div class="menu-close"><i class="fas fa-times"></i></div>
-    </div>
-    <ul class="menu-links">
-      <li><a href="../index.html">Accueil</a></li>
-      <li><a href="../about.html">A propos</a></li>
-      <li><a href="../experiences.html">Experiences</a></li>
-      <li><a href="../projects-hub.html">Projets</a></li>
-      <li><a href="../articles.html">Articles</a></li>
-      <li><a href="../index.html#footer">Contact</a></li>
-    </ul>
-  </nav>
-
-  <div id="page-wrapper">
-    <section id="header">
-      <div class="container">
-        <div id="logo">
-          <img loading="lazy" decoding="async" src="../../assets/images/IMG_0318.webp" alt="Abderrahman El Ouali" />
-          <h1><a href="../index.html">Abderrahman El Ouali</a></h1>
-        </div>
-        <div style="display:flex;align-items:center;">
-	<button class="theme-toggle" id="theme-toggle-btn" aria-label="Changer de thème"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
-	<div class="menu-toggle" id="menu-btn">
-		<i class="fas fa-bars"></i>
-		<span>Menu</span>
-	</div>
-</div>
+<body>
+  <!-- @header:projects -->
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Accueil &mdash; Abderrahman El Ouali">
+        <img src="../../assets/images/IMG_0318.webp" alt="" width="38" height="38" />
+        <span class="brand-text"><strong>Abderrahman El Ouali</strong><small>Data Engineer &middot; Architecture IT</small></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="../about.html">&Agrave; propos</a></li>
+          <li><a href="../experiences.html">Parcours</a></li>
+          <li><a href="../projects-hub.html" aria-current="page">Projets</a></li>
+          <li><a href="../articles.html">Articles</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta-mobile" href="../index.html#contact">Me contacter</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Choisir la langue"><a href="../../pages/projects/data_analyse_ocp.html" hreflang="fr" lang="fr" title="Fran&ccedil;ais" aria-current="true">FR</a><a href="../../en/projects/data_analyse_ocp.html" hreflang="en" lang="en" title="English">EN</a></div>
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Basculer le th&egrave;me clair / sombre"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
+        <a class="btn btn-primary btn-sm nav-cta" href="../index.html#contact">Me contacter</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
       </div>
-    </section>
+    </div>
+  </header>
+  <!-- /@header -->
 
-    <main class="project-main">
+  <main id="main" class="project-main">
       <section class="project-hero reveal">
         <div class="container">
+          <ol class="breadcrumb"><li><a href="../projects-hub.html">Projets</a></li><li><a href="../projects-data.html">Data &amp; IA</a></li><li aria-current="page">Maintenance Prédictive Compresseurs OCP</li></ol>
           <span class="project-type"><i class="fas fa-industry"></i> Data / IA</span>
-          <h1>Maintenance Predictive Compresseurs OCP</h1>
-          <p>Developpement d'une solution de machine learning appliquee a un equipement industriel critique afin d'anticiper les derives de performance et d'aider les equipes a passer d'une logique reactive a une logique predictive.</p>
+          <h1>Maintenance Prédictive Compresseurs OCP</h1>
+          <p>Développement d'une solution de machine learning appliquée à un équipement industriel critique afin d'anticiper les dérivés de performance et d'aider les équipes à passer d'une logique réactive à une logique prédictive.</p>
 
           <div class="project-meta">
-            <article class="meta-card"><span>Role</span><strong>Data Analyst & ML Developer</strong></article>
+            <article class="meta-card"><span>Rôle</span><strong>Data Analyst & ML Developer</strong></article>
             <article class="meta-card"><span>Contexte</span><strong>OCP Group</strong></article>
             <article class="meta-card"><span>Domaine</span><strong>Industrie / Maintenance</strong></article>
             <article class="meta-card"><span>Stack</span><strong>Python, Scikit-learn, Pandas, Flask</strong></article>
@@ -92,102 +83,125 @@
         <article class="project-slider reveal" data-slider>
           <div class="slides">
             <figure class="slide">
-              <img loading="lazy" decoding="async" src="../../assets/images/performance_compresseur_complex.webp" alt="Interface de prediction compresseur" />
-              <figcaption>Interface de prediction de performance a partir de donnees process.</figcaption>
+              <img loading="lazy" decoding="async" src="../../assets/images/performance_compresseur_complex.webp" alt="Interface de prédiction compresseur" />
+              <figcaption>Interface de prédiction de performance à partir de données process.</figcaption>
             </figure>
             <figure class="slide">
-              <img loading="lazy" decoding="async" src="../../assets/images/compresseur.webp" alt="Comparaison reel versus predit" />
-              <figcaption>Comparaison des valeurs reelles et des predictions du modele.</figcaption>
+              <img loading="lazy" decoding="async" src="../../assets/images/compresseur.webp" alt="Comparaison réel versus predit" />
+              <figcaption>Comparaison des valeurs réelles et des prédictions du modèle.</figcaption>
             </figure>
             <figure class="slide">
-              <img loading="lazy" decoding="async" src="../../assets/images/logo-ocp.webp" alt="Contexte industriel OCP" />
-              <figcaption>Projet applique a un equipement critique de production chez OCP.</figcaption>
+              <img loading="lazy" decoding="async" src="../../assets/images/logos/ocp.webp" alt="Contexte industriel OCP" />
+              <figcaption>Projet appliqué à un équipement critique de production chez OCP.</figcaption>
             </figure>
           </div>
-          <button class="slider-control prev" type="button" aria-label="Slide precedente"><i class="fas fa-chevron-left"></i></button>
-          <button class="slider-control next" type="button" aria-label="Slide suivante"><i class="fas fa-chevron-right"></i></button>
+          <button class="slider-control prev" type="button" aria-label="Image pr&eacute;c&eacute;dente"><i class="fas fa-chevron-left"></i></button>
+          <button class="slider-control next" type="button" aria-label="Image suivante"><i class="fas fa-chevron-right"></i></button>
           <div class="slider-dots"></div>
         </article>
 
         <section class="project-section reveal">
           <h2>Contexte</h2>
-          <p>Le compresseur radial Siemens SFO est un equipement critique dans la production d'acide sulfurique. Une derive de performance peut impacter la disponibilite de la ligne, la consommation energetique et la planification des interventions.</p>
-          <p>Le projet visait a exploiter l'historique des donnees process pour produire un indicateur predictif utile aux equipes, avec une interface simple permettant de tester rapidement de nouveaux releves.</p>
+          <p>Le compresseur radial Siemens SFO est un équipement critique dans la production d'acide sulfurique. Une dérive de performance peut impacter la disponibilité de la ligne, la consommation énergétique et la planification des interventions.</p>
+          <p>Le projet visait à exploiter l'historique des données process pour produire un indicateur prédictif utile aux équipes, avec une interface simple permettant de tester rapidement de nouveaux relevés.</p>
         </section>
 
         <section class="project-section reveal">
           <h2>Approche data science</h2>
           <ul class="project-list">
-            <li>Preparation et analyse de 24 mois d historique de donnees process.</li>
-            <li>Nettoyage des valeurs manquantes, controle des variables process et exploration des correlations.</li>
-            <li>Modele de regression Random Forest pour predire la performance du compresseur.</li>
-            <li>Exposition du modele via API Flask pour integration operationnelle.</li>
-            <li>Interface web simple pour upload des releves et prediction instantanee.</li>
+            <li>Préparation et analyse de 24 mois d'historique de données process.</li>
+            <li>Nettoyage des valeurs manquantes, contrôle des variables process et exploration des correlations.</li>
+            <li>Modèle de régression Random Forest pour prédire la performance du compresseur.</li>
+            <li>Exposition du modèle via API Flask pour intégration opérationnelle.</li>
+            <li>Interface web simple pour upload des relevés et prédiction instantanée.</li>
           </ul>
         </section>
 
         <section class="project-section reveal">
           <h2>Industrialisation</h2>
           <ul class="project-list">
-            <li>Separation entre preparation des donnees, entrainement du modele, prediction et interface utilisateur.</li>
-            <li>Serialisation du modele afin de pouvoir le recharger sans reentrainement a chaque prediction.</li>
-            <li>Creation d'une API Flask pour rendre le modele consommable par une interface ou un autre systeme.</li>
-            <li>Presentation des resultats de facon lisible pour faciliter l'interpretation terrain.</li>
+            <li>Séparation entre préparation des données, entraînement du modèle, prédiction et interface utilisateur.</li>
+            <li>Sérialisation du modèle afin de pouvoir le recharger sans réentraînement à chaque prédiction.</li>
+            <li>Création d'une API Flask pour rendre le modèle consommable par une interface ou un autre système.</li>
+            <li>Présentation des résultats de facon lisible pour faciliter l'interprétation terrain.</li>
           </ul>
         </section>
 
         <section class="project-section reveal">
-          <h2>Resultats</h2>
+          <h2>Résultats</h2>
           <div class="results-grid">
             <article class="result-card">
               <i class="fas fa-chart-line"></i>
-              <h3>Prediction exploitable</h3>
-              <p>Le modele fournit une estimation de performance utilisable pour comparer comportement attendu et releves observes.</p>
+              <h3>Prédiction exploitable</h3>
+              <p>Le modèle fournit une estimation de performance utilisable pour comparer comportement attendu et relevés observés.</p>
             </article>
             <article class="result-card">
               <i class="fas fa-tools"></i>
               <h3>Maintenance proactive</h3>
-              <p>La solution aide a identifier plus tot les ecarts qui meritent une investigation technique.</p>
+              <p>La solution aide à identifier plus tot les écarts qui méritent une investigation technique.</p>
             </article>
             <article class="result-card">
               <i class="fas fa-desktop"></i>
-              <h3>Outil operationnel</h3>
-              <p>L'API et l'interface rendent le modele plus accessible qu'un notebook isole.</p>
+              <h3>Outil opérationnel</h3>
+              <p>L'API et l'interface rendent le modèle plus accessible qu'un notebook isole.</p>
             </article>
           </div>
         </section>
 
         <section class="project-cta reveal">
-          <a href="https://github.com/elouali-code/OCP-Projet" target="_blank" class="btn-primary">
+          <a href="https://github.com/elouali-code/OCP-Projet" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
             <i class="fab fa-github"></i> Voir le code sur GitHub
           </a>
-          <a href="../projects-data.html" class="btn-primary"><i class="fas fa-arrow-left"></i> Retour aux projets Data & IA</a>
+          <a href="../projects-data.html" class="btn btn-ghost"><i class="fas fa-arrow-left"></i> Retour aux projets Data &amp; IA</a>
         </section>
       </section>
     </main>
 
-    <section id="footer">
-      <div class="container">
-        <p>&copy; 2026 Abderrahman El Ouali. Tous droits reserves.</p>
+  <!-- @footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong>Abderrahman El Ouali</strong>
+        <p>Ing&eacute;nieur INSA Toulouse &mdash; data engineering, architecture IT et cloud.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:el-ouali@insa-toulouse.fr" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
       </div>
-    </section>
-  </div>
-
-  <script src="../../assets/js/jquery.min.js"></script>
-  <script src="../../assets/js/jquery.dropotron.min.js"></script>
-  <script src="../../assets/js/browser.min.js"></script>
-  <script src="../../assets/js/breakpoints.min.js"></script>
-  <script src="../../assets/js/util.js"></script>
-  <script src="../../assets/js/main.js"></script>
-  <script src="../../assets/js/project-template.js"></script>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="../about.html">&Agrave; propos</a></li>
+          <li><a href="../experiences.html">Parcours</a></li>
+          <li><a href="../articles.html">Articles</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Projets</h4>
+        <ul>
+          <li><a href="../projects-data.html">Data &amp; IA</a></li>
+          <li><a href="../projects-archi.html">Architecture IT</a></li>
+          <li><a href="../projects-dev.html">DevOps &amp; Dev</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="../../assets/docs/Cv_EL_OUALI_2025.pdf" download><i class="fas fa-file-arrow-down"></i>CV (PDF)</a></li>
+          <li><a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i>LinkedIn</a></li>
+          <li><a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i>GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-year>2026</span> Abderrahman El Ouali. Tous droits r&eacute;serv&eacute;s.</span>
+      <a href="#top">Haut de page <i class="fas fa-arrow-up"></i></a>
+    </div>
+  </footer>
+  <script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js" defer></script>
+  <script src="https://files.bpcontent.cloud/2026/02/10/08/20260210084024-LPO917N1.js" defer></script>
+  <!-- /@footer -->
 </body>
 </html>
-
-
-
-
-
-
-
-
-

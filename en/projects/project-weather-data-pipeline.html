@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project - End-to-End Weather Pipeline</title>
+  <meta name="description" content="Data engineering project: an end-to-end weather pipeline covering API ingestion, transformation, a SQLite data warehouse and Metabase dashboards." />
+  <link rel="canonical" href="https://elouali.github.io/en/projects/project-weather-data-pipeline.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Project - End-to-End Weather Pipeline" />
+  <meta property="og:description" content="Batch ETL pipeline with a layered architecture: raw -> transformed -> warehouse -> BI." />
+  <meta property="og:url" content="https://elouali.github.io/en/projects/project-weather-data-pipeline.html" />
+  <meta property="og:image" content="https://elouali.github.io/assets/images/temperature-trend-by-city.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- @assets -->
+  <meta name="theme-color" content="#0a0e1a" />
+  <link rel="icon" type="image/png" href="../../favicon.png" />
+  <link rel="apple-touch-icon" href="../../favicon.png" />
+  <link rel="alternate" hreflang="fr" href="https://elouali.github.io/pages/projects/project-weather-data-pipeline.html" />
+  <link rel="alternate" hreflang="en" href="https://elouali.github.io/en/projects/project-weather-data-pipeline.html" />
+  <link rel="alternate" hreflang="x-default" href="https://elouali.github.io/pages/projects/project-weather-data-pipeline.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/site.css" />
+  <script>try{var t=localStorage.getItem('portfolio-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <script src="../../assets/js/site.js" defer></script>
+  <!-- /@assets -->
+</head>
+<body>
+  <!-- @header:projects -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Home &mdash; Abderrahman El Ouali">
+        <img src="../../assets/images/IMG_0318.webp" alt="" width="38" height="38" />
+        <span class="brand-text"><strong>Abderrahman El Ouali</strong><small>Data Engineer &middot; IT Architecture</small></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../experiences.html">Experience</a></li>
+          <li><a href="../projects-hub.html" aria-current="page">Projects</a></li>
+          <li><a href="../articles.html">Articles</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta-mobile" href="../index.html#contact">Contact me</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Choose language"><a href="../../pages/projects/project-weather-data-pipeline.html" hreflang="fr" lang="fr" title="Fran&ccedil;ais">FR</a><a href="../../en/projects/project-weather-data-pipeline.html" hreflang="en" lang="en" title="English" aria-current="true">EN</a></div>
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Toggle light / dark theme"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
+        <a class="btn btn-primary btn-sm nav-cta" href="../index.html#contact">Contact me</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <!-- /@header -->
+
+  <main id="main" class="project-main">
+      <section class="project-hero reveal">
+        <div class="container">
+          <ol class="breadcrumb"><li><a href="../projects-hub.html">Projects</a></li><li><a href="../projects-data.html">Data &amp; AI</a></li><li aria-current="page">End-to-End Weather Pipeline</li></ol>
+          <span class="project-type"><i class="fas fa-cloud-sun-rain"></i> Data Engineering / BI</span>
+          <h1>End-to-End Weather Pipeline</h1>
+          <p>Designing a complete data engineering pipeline, from API ingestion to BI visualisation, organised in layers inspired by data lake / warehouse practices.</p>
+          <div class="project-meta">
+            <article class="meta-card"><span>Role</span><strong>Data Engineer</strong></article>
+            <article class="meta-card"><span>Type</span><strong>Personal project</strong></article>
+            <article class="meta-card"><span>Level</span><strong>Production-oriented</strong></article>
+            <article class="meta-card"><span>Stack</span><strong>Python, Pandas, DuckDB, SQLite, Metabase</strong></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="container project-grid">
+        <article class="project-slider reveal" data-slider>
+          <div class="slides">
+            <figure class="slide"><img loading="lazy" decoding="async" src="../../assets/images/temperature-trend-by-city.png" alt="Temperature trend by city" /><figcaption>Final dashboard: tracking temperature trends by city to check the quality and usability of the pipeline.</figcaption></figure>
+            <figure class="slide"><img loading="lazy" decoding="async" src="../../assets/images/average-humidity-by-city.png" alt="Average humidity by city" /><figcaption>Average humidity by city</figcaption></figure>
+            <figure class="slide"><img loading="lazy" decoding="async" src="../../assets/images/average-temperature-by-city.png" alt="Average temperature by city" /><figcaption>Average temperature by city</figcaption></figure>
+          </div>
+          <button class="slider-control prev" type="button" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+          <button class="slider-control next" type="button" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+          <div class="slider-dots"></div>
+        </article>
+
+        <section class="project-section reveal">
+          <h2>Context</h2>
+          <p>The aim was to build a complete data pipeline, not just an extraction script. Weather data is a good use case because it combines API ingestion, format normalisation, city handling, timestamps, quality checks and analytical reporting.</p>
+          <p>I structured the project as a small data system: a raw layer to keep the source data, a transformed layer to clean and standardise it, and a warehouse layer to feed the BI indicators.</p>
+        </section>
+
+        <section class="project-section reveal">
+          <h2>Data architecture</h2>
+          <ul class="project-list">
+            <li>Batch ingestion in Python from a public weather API, handling cities and timestamps.</li>
+            <li>Storing raw responses in a raw layer so transformations can be replayed or audited.</li>
+            <li>Cleaning with Pandas: column typing, unit normalisation, missing value checks.</li>
+            <li>Using DuckDB to prepare analytical views and quickly test aggregations.</li>
+            <li>Loading into SQLite as a simple, portable local warehouse that connects easily to Metabase.</li>
+            <li>Building dashboards to track temperature, humidity and city comparisons.</li>
+          </ul>
+        </section>
+
+        <section class="project-section reveal">
+          <h2>Quality &amp; operations</h2>
+          <ul class="project-list">
+            <li>Separating responsibilities between ingestion, transformation, loading and visualisation.</li>
+            <li>Organising the repository so each step can be rerun without mixing raw and transformed data.</li>
+            <li>Preparing final tables a BI tool can read, rather than connecting the raw data directly.</li>
+            <li>A deliberately lightweight local stack to show data engineering logic without cloud dependencies.</li>
+          </ul>
+        </section>
+
+        <section class="project-section reveal">
+          <h2>Results</h2>
+          <div class="results-grid">
+            <article class="result-card"><i class="fas fa-layer-group"></i><h3>Complete pipeline</h3><p>The chain covers the whole cycle: API, raw, transformation, local warehouse and BI dashboard.</p></article>
+            <article class="result-card"><i class="fas fa-chart-line"></i><h3>Usable dashboards</h3><p>The final indicators make it possible to compare cities and follow weather trends over time.</p></article>
+            <article class="result-card"><i class="fas fa-cogs"></i><h3>Modular approach</h3><p>Each step can evolve independently: a new API source, a new transformation or a new dashboard.</p></article>
+          </div>
+        </section>
+
+        <section class="project-section reveal">
+          <h2>Possible improvements</h2>
+          <ul class="project-list">
+            <li>Add scheduled orchestration with Airflow, Prefect or GitHub Actions.</li>
+            <li>Add data quality tests to automatically detect inconsistent values.</li>
+            <li>Replace SQLite with a cloud warehouse if data volume or the number of users grows.</li>
+          </ul>
+        </section>
+
+        <section class="project-cta reveal">
+          <a href="https://github.com/elouali-code/weather-data-pipeline" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fab fa-github"></i> View the code on GitHub</a>
+          <a href="../projects-data.html" class="btn btn-ghost"><i class="fas fa-arrow-left"></i> Back to Data &amp; AI projects</a>
+        </section>
+      </section>
+    </main>
+
+  <!-- @footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong>Abderrahman El Ouali</strong>
+        <p>INSA Toulouse engineer &mdash; data engineering, IT architecture and cloud.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:el-ouali@insa-toulouse.fr" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../experiences.html">Experience</a></li>
+          <li><a href="../articles.html">Articles</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Projects</h4>
+        <ul>
+          <li><a href="../projects-data.html">Data &amp; AI</a></li>
+          <li><a href="../projects-archi.html">IT Architecture</a></li>
+          <li><a href="../projects-dev.html">DevOps &amp; Dev</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="../../assets/docs/Cv_EL_OUALI_2025.pdf" download><i class="fas fa-file-arrow-down"></i>Resume (PDF, French)</a></li>
+          <li><a href="https://www.linkedin.com/in/elouali/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i>LinkedIn</a></li>
+          <li><a href="https://github.com/elouali-code" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i>GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-year>2026</span> Abderrahman El Ouali. All rights reserved.</span>
+      <a href="#top">Back to top <i class="fas fa-arrow-up"></i></a>
+    </div>
+  </footer>
+  <script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js" defer></script>
+  <script src="https://files.bpcontent.cloud/2026/02/10/08/20260210084024-LPO917N1.js" defer></script>
+  <!-- /@footer -->
+</body>
+</html>

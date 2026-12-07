@@ -1,24 +1,23 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta http-equiv="refresh" content="0; url=pages/index.html" />
-  <link rel="canonical" href="pages/index.html" />
-  <title>Redirection...</title>
-  <script>window.location.replace('pages/index.html');</script>
-
-		<link rel="stylesheet" href="assets/css/responsive.css" />
+  <title>Abderrahman El Ouali — Ingénieur Data &amp; Architecture IT</title>
+  <meta name="description" content="Portfolio d'Abderrahman El Ouali, ingénieur data et architecture IT." />
+  <link rel="canonical" href="https://elouali.github.io/pages/index.html" />
+  <link rel="alternate" hreflang="fr" href="https://elouali.github.io/pages/index.html" />
+  <link rel="alternate" hreflang="en" href="https://elouali.github.io/en/index.html" />
+  <link rel="alternate" hreflang="x-default" href="https://elouali.github.io/pages/index.html" />
+  <noscript><meta http-equiv="refresh" content="0; url=pages/index.html" /></noscript>
+  <script>
+    // Français par défaut ; on reprend la langue choisie lors d'une visite précédente.
+    var dir = 'pages';
+    try { var l = localStorage.getItem('portfolio-lang'); if (l === 'en') dir = l; } catch (e) {}
+    window.location.replace(dir + '/index.html');
+  </script>
 </head>
 <body>
-		<div class="portfolio-it-background" aria-hidden="true">
-			<div class="portfolio-it-planet"></div>
-			<span class="portfolio-it-node"></span>
-			<span class="portfolio-it-node"></span>
-			<span class="portfolio-it-node"></span>
-		</div>
-
-  <p>Redirection vers <a href="pages/index.html">pages/index.html</a>...</p>
+  <p>Redirection vers <a href="pages/index.html">le portfolio</a>… · <a href="en/index.html">English</a></p>
 </body>
 </html>
-

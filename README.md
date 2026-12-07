@@ -1,80 +1,63 @@
-# Abderrahman El Ouali - Portfolio 
+# Abderrahman El Ouali — Portfolio
 
-Site portfolio personnel statique deploye avec GitHub Pages.
+Site portfolio statique (HTML / CSS / JavaScript natif) publié avec GitHub Pages : <https://elouali.github.io>
 
-## Apercu
-
-Ce repository contient le code source du site web de presentation professionnelle:
-- profil
-- experiences
-- articles
-- projets (Data, Cloud, Dev)
-
-Le site est concu en HTML/CSS/JS.
-
-## URL de publication
-
-Le site est publie via GitHub Pages sur:
-
-`https://elouali.github.io`
-
-## Structure du projet
+## Structure
 
 ```text
 .
-|- index.html (point d entree GitHub Pages, redirection)
-|- pages/
-|  |- index.html
-|  |- about.html
-|  |- experiences.html
-|  |- articles.html
-|  |- projects-hub.html
-|  |- projects-data.html
-|  |- projects-archi.html
-|  |- projects-dev.html
-|  |- projects/
-|     |- project-*.html
-|     |- data_analyse_ocp.html
-|     |- project-template.html
-|- assets/
-|  |- css/
-|  |  |- main.css
-|  |  |- project-template.css
-|  |- js/
-|     |- main.js
-|     |- project-template.js
-|- assets/images/
-|- assets/docs/Cv_EL_OUALI_2025.pdf
+├── index.html                 # point d'entrée GitHub Pages (redirige vers pages/index.html)
+├── 404.html
+├── pages/
+│   ├── index.html             # accueil
+│   ├── about.html             # à propos
+│   ├── experiences.html       # parcours
+│   ├── articles.html          # publications
+│   ├── projects-hub.html      # catalogue des projets
+│   ├── projects-data.html     # catégorie Data & IA
+│   ├── projects-archi.html    # catégorie Architecture IT
+│   ├── projects-dev.html      # catégorie DevOps & Dev
+│   └── projects/              # études de cas (project-template.html = modèle)
+├── assets/
+│   ├── css/site.css           # design system unique (thèmes sombre / clair)
+│   ├── js/site.js             # navigation, thème, animations, carrousels, formulaire
+│   ├── images/
+│   └── docs/                  # CV et articles PDF
+└── tools/partials.ps1         # injecte en-tête, pied de page et ressources communes
 ```
 
-## Stack technique
+## En-tête, menu et pied de page
 
-- HTML5
-- CSS3
-- JavaScript
-- jQuery (scripts existants)
-- Font Awesome
-- Google Fonts
+Ils sont identiques sur toutes les pages et générés par `tools/partials.ps1`, entre des marqueurs :
 
+```html
+<!-- @assets --><!-- /@assets -->        dans <head>
+<!-- @header:projects --><!-- /@header -->  home | about | experience | projects | articles
+<!-- @footer --><!-- /@footer -->
+```
 
-## Developpement local
+Pour modifier le menu ou le pied de page : éditer `tools/partials.ps1`, puis lancer depuis la racine :
 
-Ce site est statique: aucun build requis.
+```powershell
+powershell -ExecutionPolicy Bypass -File tools/partials.ps1
+```
 
-Option simple avec Python:
+## Ajouter une étude de cas
+
+1. Copier `pages/projects/project-template.html` et remplir le contenu.
+2. Ajouter une carte dans la page catégorie (`projects-data.html`, `projects-archi.html` ou `projects-dev.html`) et mettre à jour les compteurs des onglets.
+3. Ajouter l'URL dans `sitemap.xml`.
+
+## Développement local
+
+Aucun build requis :
 
 ```bash
 python -m http.server 8000
 ```
 
-Puis ouvrir `http://localhost:8000`.
-
+puis ouvrir <http://localhost:8000>.
 
 ## Licence
 
 Voir `LICENSE.txt`.
-
-
-
-
-
