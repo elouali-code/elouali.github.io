@@ -121,7 +121,7 @@ function Get-Header([string]$a, [string]$p, [string]$active, [string]$lang, [str
 @"
 <!-- @header:$active -->
   <a class="skip-link" href="#main">$($s.skip)</a>
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="${p}index.html" aria-label="$($s.brandHome)">
         <img src="${a}assets/images/IMG_0318.webp" alt="" width="38" height="38" />
