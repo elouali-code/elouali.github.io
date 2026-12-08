@@ -1,6 +1,6 @@
 # Abderrahman El Ouali — Portfolio
 
-Site portfolio statique (HTML / CSS / JavaScript natif) publié avec GitHub Pages : <https://elouali.github.io>
+Site portfolio statique (HTML / CSS / JavaScript natif) publié avec GitHub Pages : <https://elouali-code.github.io/elouali.github.io>
 
 ## Structure
 

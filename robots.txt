@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://elouali.github.io/sitemap.xml
+Sitemap: https://elouali-code.github.io/elouali.github.io/sitemap.xml

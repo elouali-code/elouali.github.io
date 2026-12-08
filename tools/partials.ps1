@@ -23,7 +23,7 @@
 $ErrorActionPreference = 'Stop'
 $repo = Split-Path -Parent $PSScriptRoot
 $utf8 = New-Object System.Text.UTF8Encoding $false
-$site = 'https://elouali.github.io'
+$site = 'https://elouali-code.github.io/elouali.github.io'
 
 # Dossier de chaque langue, dans l'ordre du selecteur
 $langs = [ordered]@{ fr = 'pages'; en = 'en' }
@@ -211,7 +211,8 @@ foreach ($f in $files) {
   $rel = $f.FullName.Substring($repo.Length + 1) -replace '\\', '/'
   if ($rel -eq '404.html') {
     # La 404 est servie depuis n'importe quelle URL : chemins absolus, en francais.
-    $a = '/'; $p = '/pages/'; $lang = 'fr'; $relInLang = ''
+    # Le site est servi sous /elouali.github.io/ (site de projet GitHub Pages).
+    $a = '/elouali.github.io/'; $p = '/elouali.github.io/pages/'; $lang = 'fr'; $relInLang = ''
   } else {
     $top = $rel.Split('/')[0]
     $lang = ($langs.Keys | Where-Object { $langs[$_] -eq $top } | Select-Object -First 1)
